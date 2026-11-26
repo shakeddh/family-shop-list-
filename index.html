@@ -24,7 +24,7 @@ header{background:var(--leaf);color:#f3f8ec;padding:calc(18px + env(safe-area-in
 h1{font-size:clamp(26px,6vw,36px);line-height:1.05;margin:0;font-weight:800}
 .me{background:#ffffff22;border:0;color:#f3f8ec;border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;min-height:36px}
 .add{position:sticky;top:0;z-index:5;background:var(--leaf);padding:0 max(5vw,16px) 14px;box-shadow:0 6px 14px -10px #0007}
-form{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+#f{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
 input,select,button{font:inherit;font-size:16px}
 input[type=text],select{height:48px;border-radius:12px;border:0;padding:0 14px;background:#fff;color:#1d2a1b;width:100%}
 select{padding:0 10px;max-width:9.5em}
@@ -78,7 +78,7 @@ dialog h2{margin:0 0 6px;font-size:22px}
 dialog p{margin:0 0 14px;color:var(--mute)}
 dialog input{border:1px solid var(--line)!important;margin-bottom:12px}
 dialog .btn{width:100%}
-@media(max-width:600px){form{grid-template-columns:minmax(0,1fr) auto}form select{grid-column:1/-1;max-width:none;order:3}.mform{grid-template-columns:minmax(0,1fr) auto}.mform select{grid-column:1/-1;max-width:none;order:3}}
+@media(max-width:600px){#f{grid-template-columns:minmax(0,1fr) auto}#f select{grid-column:1/-1;max-width:none;order:3}.mform{grid-template-columns:minmax(0,1fr) auto}.mform select{grid-column:1/-1;max-width:none;order:3}}
 </style>
 </head>
 <body>
@@ -121,7 +121,7 @@ dialog .btn{width:100%}
 </div></main>
 <div class="toast" id="toast" role="status"><span id="tmsg"></span><button id="undo" type="button">ביטול</button></div>
 <dialog id="who">
-  <form method="dialog" id="whoF">
+  <form method="dialog" id="whoF" style="display:block">
     <h2>מי את/ה?</h2>
     <p>כדי שכולם יראו מי הוסיף מה לרשימה.</p>
     <input type="text" id="whoName" maxlength="20" placeholder="השם שלך" required aria-label="השם שלך">
